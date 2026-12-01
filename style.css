@@ -1,0 +1,88 @@
+
+/* General styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f3f6fc;
+    color: #263247;
+    margin: 0;
+}
+
+/* Header */
+.main-header {
+    background: linear-gradient(135deg, #142d4e, #2878b5);
+    color: white;
+}
+
+.main-header h1 {
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 30px;
+}
+
+/* Profile and information cards */
+.profile-card,
+.info-card,
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.profile-image {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #2878b5;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.04);
+}
+
+h2 {
+    color: #174b78;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.project-card {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card .btn {
+    margin: 5px;
+}
+
+footer {
+    background-color: #142d4e;
+    color: white;
+    margin-top: 50px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+    .main-header h1 {
+        font-size: 21px;
+    }
+
+    .profile-image {
+        width: 200px;
+        height: 200px;
+    }
+
+    .profile-card,
+    .info-card,
+    .project-card {
+        padding: 20px;
+    }
+}
